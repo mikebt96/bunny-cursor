@@ -1,0 +1,6 @@
+.DS_Store
+*.zip
+*.app/
+*.p12
+*.p8
+.env*
